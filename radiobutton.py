@@ -1,0 +1,16 @@
+import tkinter as tk
+def show():
+	var=frt.get()
+	l.config(text=var)
+window=tk.Tk()
+frt=tk.StringVar(value=0)
+rd1=tk.Radiobutton(window,text="apple",var=frt,value="apple")
+rd2=tk.Radiobutton(window,text="banana",var=frt,value="banana")
+rd3=tk.Radiobutton(window,text="cherry",var=frt,value="cherry")
+rd1.grid(row=0,column=0)
+rd2.grid(row=0,column=1)
+rd3.grid(row=1,column=0)
+l=tk.Label(window,text="")
+l.grid(row=2,column=1)
+btn=tk.Button(window,text="Submit",command=show).grid(row=1,column=1)
+window.mainloop()
